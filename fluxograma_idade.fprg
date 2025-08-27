@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxograma_idade"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 04:56:56 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA4LTI3OyIwNDoyMjo0NSAiOzM1NDQ="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA4LTI3OyIwNDo1Njo1NiAiOzE7MzY2MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <declare name="idade" type="Real" array="False" size=""/>
+            <output expression="&quot;digite seu nome &quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;digite sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &lt; 12">
+                <then>
+                    <output expression="nome&amp;&quot; vc tem &quot;&amp;idade&amp;&quot; vc &#233; uma crian&#231;a vc n&#227;o pode ingressar&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="idade &gt;= 12 and idade &lt; 18">
+                        <then>
+                            <output expression="nome&amp;&quot; vc tem &quot;&amp;idade&amp;&quot; vc &#233; um adolescente vc n&#227;o pode ingressar&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="idade &gt;=18 and idade&lt;=25">
+                                <then>
+                                    <output expression="nome&amp;&quot; vc tem &quot;&amp;idade&amp;&quot; vc &#233; um adulto pode ingressar&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="nome&amp;&quot; vc tem &quot;&amp;idade&amp;&quot; vc esta na melhor idade pode ingressar&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
